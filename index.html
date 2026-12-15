@@ -3,48 +3,87 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>محمود | العائدون من الموت</title>
+<title>محمود | عالم العائدون من الموت</title>
 <style>
-*{box-sizing:border-box}
-body{font-family:Arial;background:#0f0f0f;color:#fff;margin:0;padding:0;text-align:center}
-header{padding:25px 15px;background:#1a1a1a}
-header h1{font-size:30px;margin:5px}
-header p{color:#aaa}
-nav{display:flex;justify-content:center;gap:8px;padding:10px;background:#000;position:sticky;top:0;z-index:10;flex-wrap:wrap}
-nav button{background:#222;color:#fff;border:none;padding:10px 14px;border-radius:20px;font-size:16px;cursor:pointer}
-nav button.active{background:#e63946}
-section{display:none;padding:20px;max-width:600px;margin:auto}
-section.active{display:block}
-.card{background:#1e1e1e;padding:18px;border-radius:15px;margin:15px 0;text-align:right}
-.card h3{margin:0 0 8px}
-.card p{color:#ccc;line-height:1.7}
-.btn{display:block;background:#e63946;color:#fff;padding:13px;margin:10px 0;border-radius:10px;text-decoration:none;text-align:center;font-size:18px}
-.btn2{background:#222}
-.game-box{background:#1e1e1e;padding:15px;border-radius:15px;margin:15px 0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial;background:#08080c;color:#fff;line-height:1.6}
+.hero{background:radial-gradient(circle at 50% 0%,#3a0a0a 0%,#08080c 70%);padding:40px 20px 25px;text-align:center}
+.hero span{font-size:13px;background:#e63946;padding:6px 14px;border-radius:20px}
+.hero h1{font-size:38px;margin:15px 0 5px}
+.hero p{color:#bbb;max-width:500px;margin:auto}
+.stats{display:flex;justify-content:center;gap:15px;margin:20px 0}
+.stat{background:#ffffff10;border:1px solid #ffffff20;padding:10px 15px;border-radius:12px;font-size:13px}
+.stat b{display:block;font-size:20px;color:#ffd166}
+nav{display:flex;justify-content:center;gap:8px;padding:12px;background:#0f0f14;position:sticky;top:0;z-index:10;flex-wrap:wrap;border-bottom:1px solid #222}
+nav button{background:#1c1c24;color:#ddd;border:1px solid #2a2a35;padding:10px 16px;border-radius:25px;font-size:15px;cursor:pointer}
+nav button.active{background:#e63946;color:#fff;border-color:#e63946}
+.wrap{max-width:650px;margin:auto;padding:20px}
+section{display:none} section.active{display:block}
+.book{display:flex;gap:16px;background:linear-gradient(135deg,#1e1e28,#14141a);border:1px solid #2a2a35;border-radius:20px;padding:18px;align-items:center}
+.cover{width:110px;min-width:110px;height:165px;background:linear-gradient(160deg,#e63946,#7a0a0a);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;text-align:center;box-shadow:0 10px 30px #0009;transform:rotate(-2deg)}
+.cover small{font-size:11px;opacity:.8}.cover b{font-size:19px;line-height:1.3}
+.book-info{flex:1;text-align:right}
+.book-info h2{font-size:22px}.stars{color:#ffd166;font-size:18px}
+.book-info p{color:#aaa;font-size:14px;margin:8px 0}
+.btn{display:block;background:#e63946;color:#fff;padding:13px;border-radius:12px;text-decoration:none;text-align:center;font-weight:bold;margin-top:10px}
+.btn2{background:#fff;color:#111}
+.card{background:#14141a;border:1px solid #222;padding:18px;border-radius:18px;margin:16px 0}
+.card h3{font-size:19px;margin-bottom:6px}.card p{color:#bbb;font-size:15px}.tag{font-size:12px;color:#e63946;font-weight:bold}
+.game{display:flex;justify-content:space-between;align-items:center;background:#14141a;border:1px solid #222;padding:16px;border-radius:18px;margin:12px 0}
+.game b{font-size:18px}.game span{color:#aaa;font-size:13px}
+.play{background:#e63946;color:#fff;border:none;padding:10px 18px;border-radius:20px;font-size:15px;cursor:pointer}
 #board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:300px;margin:15px auto}
-.cell{background:#333;height:80px;font-size:36px;display:flex;align-items:center;justify-content:center;border-radius:10px;cursor:pointer}
+.cell{background:#222;height:80px;font-size:36px;display:flex;align-items:center;justify-content:center;border-radius:12px;cursor:pointer}
 #memory{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:320px;margin:15px auto}
-.mcard{background:#333;height:60px;font-size:28px;display:flex;align-items:center;justify-content:center;border-radius:10px;cursor:pointer}
-footer{padding:20px;color:#888;font-size:14px}
+.mcard{background:#222;height:60px;font-size:28px;display:flex;align-items:center;justify-content:center;border-radius:12px;cursor:pointer}
+footer{text-align:center;padding:25px;color:#666;font-size:13px}
+input{width:100%;padding:13px;border-radius:12px;border:1px solid #333;background:#111;color:#fff;margin:8px 0}
 </style>
 </head>
 <body>
-<header>
-<h1>📚 محمود</h1>
-<p>كاتب | العائدون من الموت</p>
-<p style="font-size:14px">عندما يعود الموتى... لا يعودون كما كانوا</p>
-</header>
+<div class="hero">
+<span>🔥 الرواية الأكثر قراءة هذا الأسبوع</span>
+<h1>محمود</h1>
+<p>كاتب رعب وتشويق. بكتب عن اللي بيخاف الناس تتكلم عنه. عندما يعود الموتى... لا يعودون كما كانوا.</p>
+<div class="stats"><div class="stat"><b>+1,200</b>قارئ</div><div class="stat"><b>4.9 ⭐</b>تقييم القراء</div><div class="stat"><b>3</b>مقالات</div></div>
+</div>
 <nav>
 <button onclick="show('books')" id="b-books" class="active">📚 كتبي</button>
 <button onclick="show('articles')" id="b-articles">✍️ مقالاتي</button>
 <button onclick="show('games')" id="b-games">🎮 ألعابي</button>
 <button onclick="show('contact')" id="b-contact">📞 تواصل</button>
 </nav>
+<div class="wrap">
 <section id="books" class="active">
-<div class="card">
-<h3>📖 العائدون من الموت</h3>
-<p>رواية رعب وتشويق. ماذا لو عاد من دفنتهم؟ وهل ما عاد هو نفس الشخص الذي تعرفه؟</p>
-<a class="btn" href="عائدون من الموت .pdf">📖 اقرأ الكتاب</a>
-<a class="btn btn2" href="عائدون من الموت .pdf" download>⬇️ تحميل الكتاب</a>
+<div class="book">
+<div class="cover"><small>رواية</small><b>العائدون من الموت</b><small>محمود</small></div>
+<div class="book-info"><h2>العائدون من الموت</h2><div class="stars">★★★★★ 4.9</div><p>رواية رعب وتشويق. ماذا لو عاد من دفنتهم؟ وهل ما عاد هو نفس الشخص الذي تعرفه؟</p><p>📄 120 صفحة • ⏱ 2 ساعة قراءة</p><a class="btn" href="عائدون من الموت .pdf">📖 اقرأ الآن مجاناً</a><a class="btn btn2" href="عائدون من الموت .pdf" download>⬇️ تحميل PDF</a></div>
 </div>
-<div class="card"><h3>📖 الكتاب القادم...</h3><p>قريباً.. رواية جديدة.
+<div class="card"><span class="tag">قريباً</span><h3>📖 الكتاب الثاني: من يطرق الباب ليلاً؟</h3><p>رواية جديدة أقوى من الأولى. اللي هيقرأ الأولى هيفهم التانية. استناني.</p></div>
+</section>
+<section id="articles">
+<div class="card"><span class="tag">✍️ مقال • 3 دقائق قراءة</span><h3>ليه بخاف أكتب؟</h3><p>كل كاتب بيخاف في البداية. الفرق بين اللي بيكمل واللي بيقف، إن واحد فيهم قرر يدوس نشر رغم الخوف. أنا قررت.. وانت؟</p></div>
+<div class="card"><span class="tag">✍️ كواليس الرواية</span><h3>العائدون من الموت.. منين جت الفكرة؟</h3><p>الفكرة جتلي من سؤال واحد: لو حد مات ورجع، هل هنحبه زي الأول؟ ولا هنخاف منه؟ الرواية كلها بتحاول تجاوب على السؤال ده.</p></div>
+<div class="card"><span class="tag">✍️ نصيحة</span><h3>نصيحة لأي حد عايز يبدأ يكتب</h3><p>متستناش تبقى جاهز. اكتب وانت مش جاهز. أول كتاب ليا مكنش كامل، بس كان بداية. البداية أهم من الكمال.</p></div>
+</section>
+<section id="games">
+<div class="game"><div><b>❌ لعبة XO</b><br><span>العب مع صاحبك</span></div><button class="play" onclick="document.getElementById('xoBox').style.display='block';window.scrollTo(0,500)">العب</button></div>
+<div id="xoBox" style="display:none" class="card"><h3 style="text-align:center">❌ XO ⭕</h3><p id="xoStatus" style="text-align:center">دور X</p><div id="board"></div><button onclick="resetXO()" class="play" style="display:block;margin:auto">العب تاني</button></div>
+<div class="game"><div><b>🧠 لعبة الذاكرة</b><br><span>لعبة رعب خفيفة</span></div><button class="play" onclick="document.getElementById('memBox').style.display='block';window.scrollTo(0,800)">العب</button></div>
+<div id="memBox" style="display:none" class="card"><h3 style="text-align:center">🧠 الذاكرة</h3><div id="memory"></div><button onclick="startMemory()" class="play" style="display:block;margin:10px auto">ابدأ من جديد</button></div>
+</section>
+<section id="contact">
+<div class="card"><h3>📞 كلمني</h3><p>عايز تقولي رأيك في الرواية؟ ابعتلي على واتساب، برد بنفسي.</p><a class="btn" href="https://wa.me/201000000000">💬 واتساب</a><a class="btn btn2" href="https://www.facebook.com/">فيسبوك</a><p style="font-size:12px;color:#888;text-align:center;margin-top:10px">غير رقم الواتساب برقمك</p></div>
+<div class="card"><h3>📩 اشترك عشان يوصلك الكتاب الجديد</h3><input placeholder="اكتب اسمك"><input placeholder="رقم واتسابك"><button class="play" style="width:100%;padding:13px" onclick="alert('تم! أول ما ينزل الكتاب الجديد هبعتلك')">اشترك</button></div>
+</section>
+</div>
+<footer>© 2026 محمود - العائدون من الموت<br>صُنع بحب للقُراء</footer>
+<script>
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));document.getElementById(id).classList.add('active');document.getElementById('b-'+id).classList.add('active');window.scrollTo(0,250);}
+let boardEl=document.getElementById('board');let cells=[],turn='X',over=false;
+function resetXO(){boardEl.innerHTML='';cells=[];turn='X';over=false;document.getElementById('xoStatus').innerText='دور X';for(let i=0;i<9;i++){let d=document.createElement('div');d.className='cell';d.onclick=()=>{if(d.innerText||over)return;d.innerText=turn;cells[i]=turn;let wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];for(let w of wins){if(cells[w[0]]&&cells[w[0]]==cells[w[1]]&&cells[w[1]]==cells[w[2]]){document.getElementById('xoStatus').innerText='كسب '+turn+' 🎉';over=true;return;}}if(cells.filter(Boolean).length==9){document.getElementById('xoStatus').innerText='تعادل!';over=true;return;}turn=turn=='X'?'O':'X';document.getElementById('xoStatus').innerText='دور '+turn;};boardEl.appendChild(d);}}resetXO();
+let emojis=['👻','💀','🧛','🧟','👻','💀','🧛','🧟'];let first=null,lock=false;
+function startMemory(){let mem=document.getElementById('memory');mem.innerHTML='';first=null;lock=false;let arr=[...emojis].sort(()=>Math.random()-0.5);arr.forEach(e=>{let d=document.createElement('div');d.className='mcard';d.innerText='?';d.dataset.v=e;d.onclick=()=>{if(lock||d.innerText!='?')return;d.innerText=e;if(!first){first=d;}else{if(first.dataset.v==e){first=null;}else{lock=true;let f=first;first=null;setTimeout(()=>{d.innerText='?';f.innerText='?';lock=false;},700);}}};mem.appendChild(d);});}startMemory();
+</script>
+</body>
+  </html>
