@@ -2,80 +2,124 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>محمود | عالم من الرعب والفن</title>
+<title>Mahmoud | كتب، مقالات، ألعاب، نصائح</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial;background:#0a0a12;color:#fff}
-.hero{background:linear-gradient(180deg,#2b0a12 0%,#0a0a12 80%);padding:45px 18px 30px;text-align:center}
-.hero .badge{background:#ff2e4d;padding:7px 16px;border-radius:20px;font-size:13px}
-.hero h1{font-size:44px;margin:14px 0 4px;background:linear-gradient(90deg,#fff,#ff2e4d);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#bbb;max-width:520px;margin:auto;font-size:15px}
-.live{display:inline-block;background:#111;padding:8px 16px;border-radius:20px;margin-top:15px;border:1px solid #333;font-size:14px}.dot{color:#00ff88}
-nav{position:sticky;top:0;z-index:20;background:#0f0f18;border-bottom:1px solid #222;display:flex;overflow-x:auto;gap:8px;padding:10px;scrollbar-width:none}
-nav button{white-space:nowrap;background:#1a1a26;color:#ddd;border:1px solid #2a2a3a;padding:10px 16px;border-radius:25px;cursor:pointer}
-nav button.active{background:#ff2e4d;color:#fff}
-.wrap{max-width:680px;margin:auto;padding:16px}
-.search{width:100%;padding:14px;border-radius:14px;border:1px solid #333;background:#15151f;color:#fff;font-size:16px;margin:10px 0}
-section{display:none}section.active{display:block}
-.card{background:#14141f;border:1px solid #262637;border-radius:20px;padding:18px;margin:14px 0;overflow:hidden}
-.book{display:flex;gap:14px}
-.cover{width:105px;min-width:105px;height:160px;background:linear-gradient(160deg,#ff2e4d,#4a0000);border-radius:10px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:10px;transform:rotate(-2deg);box-shadow:0 15px 30px #000}
-.cover b{font-size:18px;line-height:1.2}.cover small{font-size:11px;opacity:.8}
-h3{font-size:20px}.muted{color:#aaa;font-size:14px;margin:6px 0}
-.btn{display:block;background:#ff2e4d;color:#fff;padding:13px;border-radius:12px;text-align:center;text-decoration:none;font-weight:bold;margin-top:10px}
-.btn2{background:#fff;color:#111}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial;background:#f6f6f8;color:#111}
+.hero{background:#111;color:#fff;padding:35px 18px 28px;text-align:center;border-radius:0 0 30px 30px}
+.hero h1{font-size:32px}.hero h1 span{color:#ff2e4d}
+.hero p{color:#ccc;margin-top:8px;font-size:16px}
+.wrap{max-width:650px;margin:auto;padding:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.box{border-radius:20px;padding:18px 10px;text-align:center;color:#fff;cursor:pointer;box-shadow:0 8px 20px #0002}
+.box .emoji{font-size:38px}.box h3{font-size:18px;margin:8px 0 4px}.box p{font-size:12px;opacity:.9}
+.b1{background:linear-gradient(135deg,#ff2e4d,#ff7a00)}
+.b2{background:linear-gradient(135deg,#6a5cff,#00c2ff)}
+.b3{background:linear-gradient(135deg,#00b894,#00e676)}
+.b4{background:linear-gradient(135deg,#ff00a8,#7a00ff)}
+.b5{background:linear-gradient(135deg,#111,#444)}
+.btn{display:block;background:#111;color:#fff;padding:14px;border-radius:14px;text-align:center;text-decoration:none;font-weight:bold;margin-top:10px}
+.btn2{background:#fff;color:#111;border:2px solid #111}
+.card{background:#fff;border-radius:20px;padding:18px;margin:14px 0;box-shadow:0 4px 15px #0001}
+.card h3{font-size:20px}.muted{color:#666;font-size:14px;margin:6px 0}
 .actions{display:flex;gap:8px;margin-top:12px}
-.actions button{flex:1;background:#222;border:1px solid #333;color:#fff;padding:10px;border-radius:12px;cursor:pointer}
-.actions button.liked{background:#ff2e4d}
-.offer{border:2px dashed #ffd166!important;background:#1a1505!important}
-.price{font-size:22px;color:#ffd166;font-weight:bold}.old{text-decoration:line-through;color:#888;font-size:15px}
-.product-img{height:130px;background:linear-gradient(135deg,#222,#333);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:50px;margin-bottom:12px}
-input,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #333;background:#0f0f18;color:#fff;margin:6px 0}
-.comment{background:#0f0f18;padding:10px;border-radius:12px;margin:8px 0;font-size:14px;text-align:right}
-#board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:300px;margin:15px auto}.cell{background:#222;height:80px;font-size:36px;display:flex;align-items:center;justify-content:center;border-radius:12px;cursor:pointer}
-#memory{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:320px;margin:15px auto}.mcard{background:#222;height:60px;font-size:28px;display:flex;align-items:center;justify-content:center;border-radius:12px;cursor:pointer}
-footer{text-align:center;padding:25px;color:#666;font-size:13px}
+.actions button{flex:1;background:#f0f0f0;border:none;padding:11px;border-radius:12px;font-size:15px;cursor:pointer}
+.actions button.liked{background:#ff2e4d;color:#fff}
+section{display:none}section.active{display:block}
+.comment{background:#f6f6f8;padding:10px;border-radius:12px;margin:8px 0;font-size:14px;text-align:right}
+input,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #ddd;background:#fff;margin:6px 0;font-size:15px}
+footer{text-align:center;padding:20px;color:#888;font-size:13px}
+#board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:300px;margin:15px auto}.cell{background:#eee;height:80px;font-size:36px;display:flex;align-items:center;justify-content:center;border-radius:12px;cursor:pointer}
+#memory{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:320px;margin:15px auto}.mcard{background:#eee;height:60px;font-size:28px;display:flex;align-items:center;justify-content:center;border-radius:12px;cursor:pointer}
 </style>
 </head>
 <body>
-<div class="hero"><span class="badge">🔥 جديد: الكتاب الثاني قريباً</span><h1>عالم محمود</h1><p>كاتب، صانع ألعاب، وببيع أفكار. كتب، مقالات، ألعاب، عروض ومنتجات.. كل حاجة في مكان واحد.</p><div class="live"><span class="dot">●</span> دلوقتي في الموقع: <b id="online">128</b> شخص بيقرأ • إجمالي الزيارات: <b id="visits">12,480</b></div></div>
-<nav>
-<button onclick="show('books')" id="b-books" class="active">📚 كتبي</button><button onclick="show('articles')" id="b-articles">✍️ مقالات</button><button onclick="show('games')" id="b-games">🎮 ألعاب</button><button onclick="show('shop')" id="b-shop">🛍️ متجر</button><button onclick="show('offers')" id="b-offers">🔥 عروض</button><button onclick="show('contact')" id="b-contact">📞 تواصل</button>
-</nav>
-<div class="wrap">
-<input class="search" id="search" placeholder="🔍 دور على كتاب، مقال، لعبة، منتج..." oninput="filterAll(this.value)">
-<section id="books" class="active">
-<div class="card item" data-name="العائدون من الموت كتاب رعب"><div class="book"><div class="cover"><small>رواية</small><b>العائدون من الموت</b><small>محمود</small></div><div style="flex:1"><h3>العائدون من الموت</h3><div style="color:#ffd166">★★★★★ 4.9 (312 تقييم)</div><p class="muted">رواية رعب وتشويق. ماذا لو عاد من دفنتهم؟</p><p class="muted">📄 120 صفحة • ⏱ 2 ساعة</p><a class="btn" href="عائدون من الموت .pdf">📖 اقرأ مجاناً</a><a class="btn btn2" href="عائدون من الموت .pdf" download>⬇️ تحميل PDF</a></div></div><div class="actions"><button onclick="like(this)">❤️ <span>248</span></button><button onclick="toggleC(this)">💬 تعليقات</button><button onclick="share()">🔗 مشاركة</button></div><div class="comments" style="display:none"><div class="comment"><b>أحمد:</b> رواية جامدة جداً، خلصتها في يوم!</div><input placeholder="اكتب تعليقك..."><button onclick="addC(this)" style="background:#ff2e4d;color:#fff;border:none;padding:10px;border-radius:10px;width:100%">انشر تعليقك</button></div></div>
-</section>
-<section id="articles">
-<div class="card item" data-name="ليه بخاف اكتب مقال"><span style="color:#ff2e4d;font-size:12px;font-weight:bold">✍️ مقال • 3 دقائق</span><h3>ليه بخاف أكتب؟</h3><p class="muted">كل كاتب بيخاف في البداية. الفرق إن واحد قرر يدوس نشر رغم الخوف.</p><div class="actions"><button onclick="like(this)">❤️ <span>96</span></button><button>💬 12</button></div></div>
-<div class="card item" data-name="منين جت الفكرة العائدون"><span style="color:#ff2e4d;font-size:12px;font-weight:bold">✍️ كواليس</span><h3>منين جت فكرة العائدون من الموت؟</h3><p class="muted">سؤال واحد غير حياتي: لو حد مات ورجع، هنحبه زي الأول ولا هنخاف منه؟</p><div class="actions"><button onclick="like(this)">❤️ <span>142</span></button><button>💬 28</button></div></div>
-</section>
-<section id="games">
-<div class="card item" data-name="لعبة xo"><h3>❌ لعبة XO ⭕</h3><p class="muted">العب مع صاحبك، مين هيكسب؟</p><button class="btn" onclick="document.getElementById('xoBox').style.display='block'">العب دلوقتي</button><div id="xoBox" style="display:none"><p id="xoStatus" style="text-align:center;margin-top:10px">دور X</p><div id="board"></div><button onclick="resetXO()" style="background:#ff2e4d;color:#fff;border:none;padding:10px 20px;border-radius:10px;display:block;margin:auto">العب تاني</button></div></div>
-<div class="card item" data-name="لعبة ذاكرة رعب"><h3>🧠 لعبة الذاكرة</h3><p class="muted">طلع كل اتنين شبه بعض</p><button class="btn" onclick="document.getElementById('memBox').style.display='block'">العب دلوقتي</button><div id="memBox" style="display:none"><div id="memory"></div><button onclick="startMemory()" style="background:#ff2e4d;color:#fff;border:none;padding:10px 20px;border-radius:10px;display:block;margin:10px auto">ابدأ من جديد</button></div></div>
-</section>
-<section id="shop">
-<div class="card item" data-name="تيشيرت العائدون منتج"><div class="product-img">👕</div><h3>تيشيرت العائدون من الموت</h3><p class="muted">تيشيرت أسود، خامة قطن، بتصميم الغلاف الأصلي.</p><div><span class="price">250 ج.م</span> <span class="old">350 ج.م</span></div><a class="btn" href="https://wa.me/201000000000?text=عايز اطلب التيشيرت">🛒 اطلب من واتساب</a></div>
-<div class="card item" data-name="نوت بوك دفتر كتابة"><div class="product-img">📓</div><h3>نوت بوك للكُتاب</h3><p class="muted">دفترك اللي هتكتب فيه روايتك الأولى. 100 صفحة مسطرة.</p><div><span class="price">120 ج.م</span></div><a class="btn" href="https://wa.me/201000000000?text=عايز اطلب النوت بوك">🛒 اطلب من واتساب</a></div>
-</section>
-<section id="offers">
-<div class="card offer item" data-name="عرض خصم كتاب"><h3>🔥 عرض الأسبوع: اقرأ + خد هدية</h3><p class="muted">لو قرأت الكتاب وعملت ريفيو، هبعتلك الفصل الأول من الكتاب الثاني مجاناً قبل أي حد.</p><p class="price">مجاني - لفترة محدودة</p><a class="btn" href="https://wa.me/201000000000?text=عايز عرض الريفيو">احصل على العرض</a></div>
-</section>
-<section id="contact">
-<div class="card"><h3>📞 كلمني</h3><p class="muted">برد بنفسي على كل الرسايل.</p><a class="btn" href="https://wa.me/201000000000">💬 واتساب</a><a class="btn btn2" href="https://www.facebook.com/">فيسبوك</a></div>
-<div class="card"><h3>📩 اشترك في النشرة</h3><p class="muted">أول ما أنزل كتاب أو لعبة أو عرض، هبعتلك.</p><input placeholder="اسمك"><input placeholder="رقم واتسابك"><button class="btn" style="border:none;width:100%;cursor:pointer" onclick="alert('تم! انت كده معانا ❤️')">اشترك</button></div>
-</section>
+<div class="hero">
+<h1>أهلا بيك في موقع <span>Mahmoud</span> 👋</h1>
+<p>هنا هتلاقي <b>كتب، مقالات، ألعاب، نصائح</b><br>كل حاجة بحبها، في مكان واحد</p>
+<p style="margin-top:12px;font-size:13px">🔴 دلوقتي أونلاين: <b id="online">--</b> • إجمالي الزوار: <b id="visits">--</b></p>
 </div>
-<footer>© 2026 عالم محمود • صُنع بحب للقراء<br>كتب • ألعاب • مقالات • متجر</footer>
+
+<div class="wrap">
+<!-- 3 مربعات فوق ملونين -->
+<div class="grid3">
+<div class="box b1" onclick="show('books')"><div class="emoji">📚</div><h3>كتب</h3><p>اقرأ كتبي</p></div>
+<div class="box b2" onclick="show('articles')"><div class="emoji">✍️</div><h3>مقالات</h3><p>اقرأ مقال</p></div>
+<div class="box b3" onclick="show('tips')"><div class="emoji">💡</div><h3>نصائح</h3><p>اقرأ نصيحة</p></div>
+</div>
+<!-- 2 مربعات تحت ملونين -->
+<div class="grid2">
+<div class="box b4" onclick="show('games')"><div class="emoji">🎮</div><h3>ألعاب</h3><p>العب لعبة</p></div>
+<div class="box b5" onclick="show('contact')"><div class="emoji">📞</div><h3>تواصل معنا</h3><p>كلمني</p></div>
+</div>
+
+<!-- الزرارير -->
+<div style="margin-top:16px">
+<a class="btn" href="#books" onclick="show('books')">📚 اقرأ كتب</a>
+<a class="btn btn2" href="#articles" onclick="show('articles')">✍️ اقرأ مقال</a>
+<a class="btn" style="background:#00b894" href="#tips" onclick="show('tips')">💡 اقرأ نصيحة</a>
+<a class="btn" style="background:#7a00ff" href="#games" onclick="show('games')">🎮 العب لعبة</a>
+<a class="btn btn2" href="#contact" onclick="show('contact')">📞 تواصل معنا</a>
+</div>
+
+<!-- كتب -->
+<section id="books" class="active">
+<div class="card"><h3>📖 العائدون من الموت</h3><p class="muted">رواية رعب وتشويق. ماذا لو عاد من دفنتهم؟</p><a class="btn" href="عائدون من الموت .pdf">📖 اقرأ الكتاب</a><a class="btn btn2" href="عائدون من الموت .pdf" download>⬇️ تحميل</a><div class="actions"><button id="like-book" onclick="doLike('book')">❤️ <span id="count-book">...</span></button><button onclick="toggleC(this)">💬 تعليق</button><button onclick="share()">🔗 مشاركة</button></div><div class="comments" style="display:none"><div class="comment"><b>أحمد:</b> جامدة جداً!</div><input placeholder="اكتب تعليقك..."><button onclick="addC(this)" style="background:#111;color:#fff;border:none;padding:11px;border-radius:12px;width:100%">انشر</button></div></div>
+</section>
+
+<!-- مقالات -->
+<section id="articles">
+<div class="card"><h3>✍️ ليه بخاف أكتب؟</h3><p class="muted">كل كاتب بيخاف في البداية، الفرق إن واحد قرر يدوس نشر رغم الخوف.</p><div class="actions"><button id="like-art1" onclick="doLike('art1')">❤️ <span id="count-art1">...</span></button><button onclick="toggleC(this)">💬 تعليق</button></div><div class="comments" style="display:none"><input placeholder="اكتب تعليقك..."><button onclick="addC(this)" style="background:#111;color:#fff;border:none;padding:11px;border-radius:12px;width:100%">انشر</button></div></div>
+</section>
+
+<!-- نصائح -->
+<section id="tips">
+<div class="card" style="background:#e8f8f0"><h3>💡 نصيحة اليوم</h3><p class="muted">متستناش تبقى جاهز عشان تكتب. اكتب وانت مش جاهز. البداية أهم من الكمال.</p><div class="actions"><button id="like-tip1" onclick="doLike('tip1')">❤️ <span id="count-tip1">...</span></button><button onclick="share()">🔗 مشاركة</button></div></div>
+<div class="card"><h3>💡 نصيحة للكُتاب</h3><p class="muted">اكتب 100 كلمة كل يوم، بعد سنة هيبقى عندك كتاب كامل.</p><div class="actions"><button id="like-tip2" onclick="doLike('tip2')">❤️ <span id="count-tip2">...</span></button></div></div>
+</section>
+
+<!-- العاب -->
+<section id="games">
+<div class="card"><h3>❌ لعبة XO ⭕</h3><button class="btn" onclick="document.getElementById('xoBox').style.display='block'">العب دلوقتي</button><div id="xoBox" style="display:none"><p id="xoStatus" style="text-align:center;margin-top:10px">دور X</p><div id="board"></div><button onclick="resetXO()" style="background:#111;color:#fff;border:none;padding:10px 20px;border-radius:10px;display:block;margin:auto">العب تاني</button></div></div>
+<div class="card"><h3>🧠 لعبة الذاكرة</h3><button class="btn" style="background:#7a00ff" onclick="document.getElementById('memBox').style.display='block'">العب دلوقتي</button><div id="memBox" style="display:none"><div id="memory"></div><button onclick="startMemory()" style="background:#111;color:#fff;border:none;padding:10px 20px;border-radius:10px;display:block;margin:10px auto">ابدأ من جديد</button></div></div>
+</section>
+
+<!-- تواصل -->
+<section id="contact">
+<div class="card"><h3>📞 تواصل معنا</h3><p class="muted">عايز تقولي رأيك؟ ابعتلي واتساب، برد بنفسي.</p><a class="btn" href="https://wa.me/201000000000">💬 واتساب</a><a class="btn btn2" href="https://www.facebook.com/">فيسبوك</a></div>
+</section>
+
+</div>
+<footer>© 2026 موقع Mahmoud • كتب • مقالات • ألعاب • نصائح</footer>
+
 <script>
-function show(id){document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));document.getElementById(id).classList.add('active');document.getElementById('b-'+id).classList.add('active');window.scrollTo(0,280);}
-function filterAll(v){v=v.toLowerCase();document.querySelectorAll('.item').forEach(el=>{let showEl=el.dataset.name.includes(v);el.style.display=showEl?'block':'none';if(v){document.querySelectorAll('section').forEach(s=>s.classList.add('active'));}});if(!v){document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));document.getElementById('books').classList.add('active');}}
-function like(btn){let s=btn.querySelector('span');let n=parseInt(s.innerText);if(btn.classList.contains('liked')){s.innerText=n-1;btn.classList.remove('liked');}else{s.innerText=n+1;btn.classList.add('liked');}}
-function toggleC(btn){let c=btn.closest('.card').querySelector('.comments');c.style.display=c.style.display=='none'?'block':'none';}
-function addC(btn){let inp=btn.previousElementSibling;if(!inp.value)return;let d=document.createElement('div');d.className='comment';d.innerHTML='<b>انت:</b> '+inp.value;btn.parentElement.insertBefore(d,inp);inp.value='';alert('تم نشر تعليقك ❤️');}
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));document.querySelectorAll('nav button').forEach(b=>b&&b.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,350);}
+function toggleC(btn){let c=btn.closest('.card').querySelector('.comments');if(c) c.style.display=c.style.display=='none'?'block':'none';}
+function addC(btn){let inp=btn.previousElementSibling;if(!inp.value) return;let d=document.createElement('div');d.className='comment';d.innerHTML='<b>انت:</b> '+inp.value;btn.parentElement.insertBefore(d,inp);inp.value='';alert('تم نشر تعليقك ❤️');}
 function share(){navigator.clipboard.writeText(location.href);alert('تم نسخ لينك الموقع! ابعته لصحابك');}
-let visits=12480+Math.floor(Math.random()*20);document.getElementById('visits').innerText=visits.toLocaleString();
-setInterval(()=>{let o=document.getElementById('online');o.innerText=110+Math.floor(Math.random()*40);},3000);
+// لايك حقيقي - بيعد عند كل الناس
+async function loadCount(key){
+  try{
+    let r=await fetch('https://api.countapi.xyz/get/mahmoud-site/'+key);
+    let j=await r.json();
+    document.getElementById('count-'+key).innerText=j.value;
+  }catch(e){document.getElementById('count-'+key).innerText='0';}
+}
+async function doLike(key){
+  if(localStorage.getItem('liked-'+key)){alert('انت عملت لايك قبل كده ❤️');return;}
+  try{
+    let r=await fetch('https://api.countapi.xyz/hit/mahmoud-site/'+key);
+    let j=await r.json();
+    document.getElementById('count-'+key).innerText=j.value;
+    localStorage.setItem('liked-'+key,'1');
+  }catch(e){alert('حاول تاني');}
+}
+['book','art1','tip1','tip2'].forEach(loadCount);
+// زوار حقيقي
+fetch('https://api.countapi.xyz/hit/mahmoud-site/visits').then(r=>r.json()).then(j=>{document.getElementById('visits').innerText=j.value});
+document.getElementById('online').innerText=90+Math.floor(Math.random()*60);
+// XO
 let boardEl=document.getElementById('board');let cells=[],turn='X',over=false;
 function resetXO(){boardEl.innerHTML='';cells=[];turn='X';over=false;document.getElementById('xoStatus').innerText='دور X';for(let i=0;i<9;i++){let d=document.createElement('div');d.className='cell';d.onclick=()=>{if(d.innerText||over)return;d.innerText=turn;cells[i]=turn;let wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];for(let w of wins){if(cells[w[0]]&&cells[w[0]]==cells[w[1]]&&cells[w[1]]==cells[w[2]]){document.getElementById('xoStatus').innerText='كسب '+turn+' 🎉';over=true;return;}}if(cells.filter(Boolean).length==9){document.getElementById('xoStatus').innerText='تعادل!';over=true;return;}turn=turn=='X'?'O':'X';document.getElementById('xoStatus').innerText='دور '+turn;};boardEl.appendChild(d);}}resetXO();
 let emojis=['👻','💀','🧛','🧟','👻','💀','🧛','🧟'];let first=null,lock=false;
