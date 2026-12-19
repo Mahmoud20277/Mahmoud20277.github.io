@@ -2,86 +2,112 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MAHMOUD HUB | عالم محمود</title>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<title>MAHMOUD HUB 👑 | عالمك الخاص</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Rubik:wght@900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo',system-ui}
-body{background:#070312;color:#fff;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 400px at 20% 0%,#7c3aed55,transparent),radial-gradient(600px 400px at 90% 20%,#ec489955,transparent),radial-gradient(500px 400px at 50% 100%,#06b6d455,transparent);z-index:-1}
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(20px);background:rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.15);padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:22px;font-weight:900;letter-spacing:1px}.logo span{background:linear-gradient(90deg,#a78bfa,#f472b6,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.menu{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.12);display:grid;place-items:center;font-size:20px}
-.hero{padding:28px 18px 10px;text-align:center}
-.hero h1{font-size:36px;line-height:1.1;font-weight:900}.hero h1 span{background:linear-gradient(90deg,#a78bfa,#f472b6,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#cbd5e1;margin-top:10px;font-size:15px}
-.stats{display:flex;gap:10px;padding:18px}
-.stat{flex:1;background:rgba(255,255,255,.09);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:14px;text-align:center;box-shadow:0 10px 30px #0005}
-.stat b{font-size:22px;display:block}.stat span{font-size:12px;color:#cbd5e1}
-.search{margin:0 18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:13px;display:flex;gap:10px;backdrop-filter:blur(16px)}
-.search input{flex:1;background:transparent;border:none;outline:none;color:#fff;font-size:16px}.search input::placeholder{color:#94a3b8}
-.cats{display:flex;gap:9px;overflow:auto;padding:16px 18px;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}
-.cats button{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;padding:10px 18px;border-radius:999px;white-space:nowrap;font-weight:700}.cats button.active{background:#fff;color:#000}
-.section{padding:0 18px 30px}
-.section h2{font-size:21px;margin:18px 0 12px;display:flex;align-items:center;gap:8px}
-.card{background:rgba(255,255,255,.09);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.18);border-radius:24px;overflow:hidden;margin-bottom:16px;box-shadow:0 15px 40px #0006;animation:up .5s both}
-@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
-.card .cover{height:170px;background:linear-gradient(135deg,#7c3aed,#db2777,#0891b2);display:grid;place-items:center;font-size:60px;position:relative}
-.card .cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,#0006)}
-.card .cover span{position:relative;z-index:1}
-.card .info{padding:16px}
-.badge{display:inline-block;background:rgba(167,139,250,.25);border:1px solid #a78bfa55;padding:4px 10px;border-radius:999px;font-size:12px;margin-bottom:8px}
-.card h3{font-size:19px}.card p{color:#cbd5e1;font-size:13px;margin-top:4px}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#fff;color:#000;padding:14px;border-radius:14px;text-decoration:none;margin-top:14px;font-weight:900}
-.btn2{background:linear-gradient(90deg,#8b5cf6,#ec4899);color:#fff}
-.empty{text-align:center;color:#94a3b8;padding:20px;background:rgba(255,255,255,.06);border-radius:20px;border:1px dashed rgba(255,255,255,.2)}
-footer{text-align:center;padding:20px;color:#94a3b8;font-size:13px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif;-webkit-tap-highlight-color:transparent}
+body{background:#030014;color:#fff;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-1}
+.bg:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 15% 0%,#7c3aed66,transparent 60%),radial-gradient(600px 400px at 90% 20%,#ec489966,transparent 60%),radial-gradient(600px 500px at 50% 110%,#06b6d466,transparent 60%)}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.65;animation:float 9s ease-in-out infinite}
+.o1{width:380px;height:380px;background:#7c3aed;top:-100px;right:-100px}.o2{width:320px;height:320px;background:#ec4899;top:45%;left:-120px;animation-delay:2s}.o3{width:300px;height:300px;background:#22d3ee;bottom:-100px;right:35%;animation-delay:4s}
+@keyframes float{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-35px) scale(1.08)}}
+header{position:sticky;top:10px;margin:12px 14px;border-radius:22px;background:rgba(255,255,255,.09);backdrop-filter:blur(30px);border:1px solid rgba(255,255,255,.22);padding:13px 16px;display:flex;justify-content:space-between;align-items:center;z-index:100;box-shadow:0 15px 50px #0009}
+.logo{font-family:'Rubik';font-size:24px;font-weight:900;letter-spacing:.5px}.logo i{font-style:normal;background:linear-gradient(90deg,#c4b5fd,#f472b6,#67e8f9,#a3e635);background-size:300% 100%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:grad 5s linear infinite}
+@keyframes grad{to{background-position:300% 0}}
+.live{display:flex;align-items:center;gap:6px;background:#22c55e;color:#000;font-size:11px;font-weight:900;padding:7px 11px;border-radius:999px}.live b{width:8px;height:8px;background:#000;border-radius:50%;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.3}}
+.hero{padding:30px 20px 5px;text-align:center}
+.hero .top{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);padding:8px 14px;border-radius:999px;font-size:13px;backdrop-filter:blur(10px)}
+.hero h1{font-size:48px;line-height:1.02;font-weight:900;margin:16px 0 10px;letter-spacing:-.5px}.hero h1 em{font-style:normal;background:linear-gradient(90deg,#a78bfa,#f472b6,#22d3ee,#facc15);background-size:300% 100%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:grad 4s linear infinite}
+.hero p{color:#cbd5e1;font-size:15px;line-height:1.7;max-width:420px;margin:auto}
+.cta{display:flex;gap:10px;justify-content:center;margin:22px 0}
+.cta a{padding:15px 22px;border-radius:17px;text-decoration:none;font-weight:900;font-size:15px;transition:.2s}.cta a:active{transform:scale(.96)}
+.cta .a1{background:#fff;color:#000;box-shadow:0 12px 35px #ffffff40}
+.cta .a2{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;backdrop-filter:blur(10px)}
+.stats{margin:8px 18px;display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(20px);border-radius:20px;padding:14px 6px;text-align:center}
+.stat b{font-size:20px;display:block}.stat span{font-size:11px;color:#cbd5e1}
+.grid-cat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:18px}
+.cat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(20px);border-radius:22px;padding:16px 6px;text-align:center;cursor:pointer;transition:.2s}
+.cat:active{transform:scale(.95)}.cat span{font-size:32px;display:block;filter:drop-shadow(0 5px 15px #0008)}.cat b{font-size:13px;display:block;margin-top:6px}.cat small{color:#94a3b8;font-size:11px}
+.cat.on{background:#fff;color:#000;box-shadow:0 12px 30px #fff3}.cat.on small{color:#555}
+.search{margin:0 18px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:15px;display:flex;gap:10px;backdrop-filter:blur(20px);box-shadow:0 12px 35px #0006}
+.search input{flex:1;background:transparent;border:none;outline:none;color:#fff;font-size:16px;font-weight:700}.search input::placeholder{color:#94a3b8}
+.sec{padding:0 18px 8px}.sec h2{font-size:22px;margin:24px 0 12px;display:flex;justify-content:space-between;align-items:center}.sec h2 a{font-size:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;padding:7px 11px;border-radius:999px}
+.card{background:rgba(255,255,255,.09);backdrop-filter:blur(30px);border:1px solid rgba(255,255,255,.22);border-radius:28px;overflow:hidden;margin-bottom:16px;box-shadow:0 20px 50px #0008;animation:up .6s both;transition:.25s}
+.card:active{transform:scale(.98)}
+@keyframes up{from{opacity:0;transform:translateY(25px) scale(.98)}to{opacity:1;transform:none}}
+.cover{height:180px;position:relative;display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,#6d28d9,#be185d,#0e7490)}
+.cover img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.cover span{position:relative;z-index:1;font-size:70px;filter:drop-shadow(0 12px 25px #000a)}
+.cover .num{position:absolute;top:12px;left:12px;z-index:2;background:rgba(0,0,0,.6);backdrop-filter:blur(10px);padding:6px 11px;border-radius:999px;font-size:12px;font-weight:900}
+.cover .dur{position:absolute;bottom:12px;right:12px;z-index:2;background:#fff;color:#000;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:900}
+.info{padding:17px}.tag{display:inline-block;background:linear-gradient(90deg,#8b5cf6,#ec4899,#06b6d4);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:900}
+.info h3{font-size:20px;margin:10px 0 4px;line-height:1.3}.info p{color:#cbd5e1;font-size:13px;line-height:1.6}
+audio,video{width:100%;margin-top:12px;border-radius:14px;outline:none}
+.row{display:flex;gap:8px;margin-top:14px}.row a{flex:1;text-align:center;padding:14px;border-radius:15px;text-decoration:none;font-weight:900;font-size:14px}.row .p{background:#fff;color:#000;box-shadow:0 8px 25px #fff2}.row .s{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff}
+.empty{text-align:center;padding:26px;background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.35);border-radius:22px;color:#94a3b8}
+.bottom{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:calc(100% - 30px);max-width:480px;background:rgba(8,8,25,.92);backdrop-filter:blur(30px);border:1px solid rgba(255,255,255,.28);border-radius:999px;display:flex;justify-content:space-around;padding:7px;z-index:100;box-shadow:0 20px 50px #000a}
+.bottom a{text-decoration:none;color:#94a3b8;font-size:11px;text-align:center;padding:9px 12px;border-radius:999px;font-weight:700}.bottom a.on{background:#fff;color:#000}
+.spacer{height:95px}footer{text-align:center;color:#64748b;font-size:12px;padding:0 20px 15px;line-height:1.6}
 </style>
 </head>
 <body>
-<header><div class="logo">MAHMOUD <span>HUB</span></div><div class="menu">☰</div></header>
-<div class="hero"><h1>عالمك الخاص<br><span>كتب • ألعاب • تطبيقات</span></h1><p>كل اللي بتحبه في مكان واحد، بشكل فخم ومختلف 🔥</p></div>
-<div class="stats">
-<div class="stat"><b id="cBooks">0</b><span>📚 كتاب</span></div>
-<div class="stat"><b id="cGames">0</b><span>🎮 لعبة</span></div>
-<div class="stat"><b>∞</b><span>⭐ متعة</span></div>
+<div class="bg"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+<header><div class="logo">MAHMOUD <i>HUB 👑</i></div><div class="live"><b></b> LIVE • PRO</div></header>
+<div class="hero"><span class="top">✨ النسخة الاحترافية • الإصدار الذهبي 2026 🔥</span><h1>عالمك الخاص<br><em>بشكل لا يُقارن</em></h1><p>صوتيات، فيديوهات، صور، كتب، تطبيقات وألعاب. كل اللي بتحبه في تطبيق واحد فخم، سريع، ومن غير إعلانات.</p>
+<div class="cta"><a class="a1" href="#books">📚 ابدأ الآن</a><a class="a2" href="#games">🎮 العب 🔥</a></div></div>
+<div class="stats"><div class="stat"><b id="nBook">0</b><span>📚 كتاب</span></div><div class="stat"><b id="nAudio">0</b><span>🎧 صوتي</span></div><div class="stat"><b id="nVideo">0</b><span>🎬 فيديو</span></div><div class="stat"><b>4.9 ⭐</b><span>تقييم</span></div></div>
+<div class="grid-cat">
+<div class="cat on" onclick="filterCat('all',this)"><span>✨</span><b>الكل</b><small>كل المحتوى</small></div>
+<div class="cat" onclick="filterCat('audio',this)"><span>🎧</span><b>صوتيات</b><small>MP3 • أغاني</small></div>
+<div class="cat" onclick="filterCat('video',this)"><span>🎬</span><b>فيديوهات</b><small>MP4 • ريلز</small></div>
+<div class="cat" onclick="filterCat('image',this)"><span>🖼️</span><b>صور</b><small>صور وخلفيات</small></div>
+<div class="cat" onclick="filterCat('book',this)"><span>📚</span><b>كتب</b><small>PDF • روايات</small></div>
+<div class="cat" onclick="filterCat('app',this)"><span>📱</span><b>تطبيقات</b><small>APK • برامج</small></div>
 </div>
-<div class="search"><span>🔍</span><input id="search" placeholder="ابحث عن كتاب أو لعبة..."></div>
-<div class="cats"><button class="active">✨ جميع</button><button>📚 كتب</button><button>🎮 العاب</button><button>📱 تطبيقات</button><button>📰 اخبار</button></div>
-<div class="section">
-<h2>📚 الكتب المميزة</h2><div id="books-list"><div class="empty">جارى تحميل الكتب... 📖</div></div>
-<h2>🎮 ألعاب خرافية</h2><div id="games-list"><div class="empty">جارى تحميل الألعاب... 🎮</div></div>
-<div style="margin-top:20px"><a class="btn btn2" href="admin.html">⚙️ لوحة التحكم - ارفع كتاب أو لعبة 🚀</a></div>
+<div class="search"><span>🔍</span><input id="search" placeholder="دور على أي حاجة... كتاب، أغنية، لعبة"></div>
+<div class="sec">
+<div data-cat="audio" id="books-audio"><h2>🎧 الصوتيات <a href="admin.html">+ أضف</a></h2><div id="list-audio"><div class="empty">جارى التحميل...</div></div></div>
+<div data-cat="video"><h2>🎬 الفيديوهات <a href="admin.html">+ أضف</a></h2><div id="list-video"><div class="empty">جارى التحميل...</div></div></div>
+<div data-cat="image"><h2>🖼️ الصور <a href="admin.html">+ أضف</a></h2><div id="list-image"><div class="empty">جارى التحميل...</div></div></div>
+<div data-cat="book" id="books"><h2>📚 الكتب <a href="admin.html">+ أضف</a></h2><div id="list-book"><div class="empty">جارى التحميل...</div></div></div>
+<div data-cat="app"><h2>📱 التطبيقات <a href="admin.html">+ أضف</a></h2><div id="list-app"><div class="empty">جارى التحميل...</div></div></div>
+<div data-cat="game" id="games"><h2>🎮 الألعاب <a href="admin.html">+ أضف</a></h2><div id="list-game"><div class="empty">جارى التحميل...</div></div></div>
 </div>
-<footer>صُنع بحب ❤️ بواسطة محمود • MAHMOUD HUB 2026</footer>
+<div class="spacer"></div>
+<footer>صُنع بـ ❤️ وبشغل عالي جداً • MAHMOUD HUB © 2026<br>أجمل من أي موقع بدومين 🔥</footer>
+<div class="bottom"><a class="on" href="#">🏠<br>الرئيسية</a><a href="#books">📚<br>كتب</a><a href="#games">🎮<br>ألعاب</a><a href="#books-audio">🎧<br>صوتي</a><a href="admin.html">⚙️<br>لوحتي</a></div>
 <script>
 const owner="mahmoud20277",repo="mahmoud20277.github.io";
-let allBooks=[],allGames=[];
-function cardHTML(f,type){
- let name=f.name.replace('.pdf','').replace('.html','').replace(/-/g,' ').replace(/_/g,' ');
+function filterCat(c,el){document.querySelectorAll('.cat').forEach(x=>x.classList.remove('on'));el.classList.add('on');document.querySelectorAll('[data-cat]').forEach(d=>d.style.display=(c=='all'||d.dataset.cat==c)?'block':'none')}
+async function get(folder){try{let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${folder}`);let d=await r.json();return Array.isArray(d)?d:[]}catch(e){return[]}}
+function card(f,type,i){
+ let name=f.name.replace(/-/g,' ').replace(/_/g,' ');
  let link=`https://mahmoud20277.github.io/${f.path}`;
- let icon=type=='book'?'📖':'🎮';
- let grad=type=='book'?'📚':'🕹️';
- return `<div class="card"><div class="cover"><span>${grad}</span></div><div class="info"><span class="badge">${type=='book'?'كتاب • PDF':'لعبة • HTML'}</span><h3>${icon} ${name}</h3><p>${type=='book'?'استمتع بالقراءة، اضغط وابدأ رحلتك':'العب دلوقتي من غير تحميل، على طول'}</p><a class="btn ${type=='book'?'':'btn2'}" href="${link}" target="_blank">${type=='book'?'اقرأ الآن 📖':'العب الآن 🎮'}</a></div></div>`;
+ let em=type=='audio'?'🎧':type=='video'?'🎬':type=='image'?'🖼️':type=='book'?'📚':type=='app'?'📱':'🎮';
+ let lb=type=='audio'?'صوتيات • MP3':type=='video'?'فيديو • MP4':type=='image'?'صورة • HD':type=='book'?'كتاب • PDF':type=='app'?'تطبيق • APK':'لعبة • بدون تحميل';
+ let media=type=='audio'?`<audio controls src="${link}"></audio>`:type=='video'?`<video controls src="${link}" preload="metadata"></video>`:type=='image'?`<img src="${link}" style="width:100%;border-radius:14px;margin-top:12px">`:'';
+ let btn=type=='audio'||type=='video'||type=='image'?'':`<div class="row"><a class="p" href="${link}" target="_blank">${type=='book'?'📖 اقرأ الآن':type=='game'?'🎮 العب الآن':'⬇️ تحميل الآن'}</a><a class="s" href="https://wa.me/?text=${encodeURIComponent('شوف ده 🔥 '+link)}" target="_blank">↗️ مشاركة</a></div>`;
+ return `<div class="card"><div class="cover"><span>${em}</span><span class="num">#${i+1} • PRO</span><span class="dur">${type.toUpperCase()}</span></div><div class="info"><span class="tag">${lb}</span><h3>${name}</h3><p>${type=='book'?'كتاب كامل بجودة عالية، اقرأه من موبايلك من غير أي إعلانات.':type=='audio'?'اسمعها بجودة عالية، من غير تقطيع.':type=='video'?'اتفرج بجودة عالية، من غير إعلانات.':type=='image'?'صورة بجودة عالية، حملها أو شاركها.':type=='app'?'تطبيق جاهز للتحميل، سريع وآمن.':'العب دلوقتي من غير تحميل ولا إعلانات، تجربة خرافية.'}</p>${media}${btn}</div></div>`;
 }
-async function loadBooks(){
- let box=document.getElementById('books-list'); let arr=[];
- try{let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/books`);let d=await r.json();if(Array.isArray(d)) arr=arr.concat(d.filter(x=>x.name.endsWith('.pdf')))}catch(e){}
- try{let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/`);let d=await r.json();if(Array.isArray(d)) arr=arr.concat(d.filter(x=>x.name.endsWith('.pdf')))}catch(e){}
- allBooks=arr; document.getElementById('cBooks').innerText=arr.length;
- box.innerHTML=arr.length?arr.map(f=>cardHTML(f,'book')).join(''):'<div class="empty">لسه مفيش كتب، ارفع أول كتاب من لوحة التحكم 🚀</div>';
+async function loadAll(){
+ let audios=await get('audios'),videos=await get('videos'),images=await get('images'),books=await get('books'),apps=await get('apps'),games=await get('games'),root=await get('');
+ books=books.concat(root.filter(f=>f.name.endsWith('.pdf')));
+ audios=audios.concat(root.filter(f=>/\.(mp3|wav|m4a|ogg)$/i.test(f.name)));
+ videos=videos.concat(root.filter(f=>/\.(mp4|mov|webm)$/i.test(f.name)));
+ images=images.concat(root.filter(f=>/\.(jpg|jpeg|png|webp|gif)$/i.test(f.name)));
+ apps=apps.concat(root.filter(f=>/\.(apk)$/i.test(f.name)));
+ games.push({name:'game.html',path:'game.html'});
+ document.getElementById('nBook').innerText=books.length;
+ document.getElementById('nAudio').innerText=audios.length;
+ document.getElementById('nVideo').innerText=videos.length;
+ let map={audio:audios,video:videos,image:images,book:books,app:apps,game:games};
+ for(let k in map){let box=document.getElementById('list-'+k);box.innerHTML=map[k].length?map[k].map((f,i)=>card(f,k,i)).join(''):`<div class="empty">لسه مفيش حاجة هنا، ارفع أول ${k=='audio'?'أغنية 🎧':k=='video'?'فيديو 🎬':k=='image'?'صورة 🖼️':k=='book'?'كتاب 📚':k=='app'?'تطبيق 📱':'لعبة 🎮'} من لوحة التحكم 🚀</div>`}
 }
-async function loadGames(){
- let box=document.getElementById('games-list'); let arr=[];
- try{let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/games`);let d=await r.json();if(Array.isArray(d)) arr=arr.concat(d.filter(x=>x.name.endsWith('.html')&&x.name!=='index.html'))}catch(e){}
- try{let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/`);let d=await r.json();if(Array.isArray(d)) arr=arr.concat(d.filter(x=>x.name.endsWith('.html')&&x.name!=='index.html'&&x.name!=='admin.html'))}catch(e){}
- allGames=arr; document.getElementById('cGames').innerText=arr.length;
- box.innerHTML=arr.length?arr.map(f=>cardHTML(f,'game')).join(''):'<div class="empty">لسه مفيش ألعاب، ارفع أول لعبة 🔥</div>';
-}
-loadBooks(); loadGames();
-document.getElementById('search').addEventListener('input',e=>{
- let q=e.target.value.toLowerCase();
- document.querySelectorAll('#books-list .card, #games-list .card').forEach(c=>{c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none'});
-});
+loadAll();
+document.getElementById('search').addEventListener('input',e=>{let q=e.target.value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none')});
 </script>
 </body>
 </html>
