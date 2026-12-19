@@ -111,6 +111,19 @@ audio,video{width:100%;margin-top:12px;border-radius:14px}
 <script>
 const owner="mahmoud20277",repo="mahmoud20277.github.io";
 const ADMIN_PASS="4k3k-rz25-zyub";
+const MONETAG_LINK="https://uplcm.com/4/12511666";
+// ===== الإعلان الذكي: بيشتغل عند الناس بس، مش عندك انت =====
+let adShown=false;
+function isOwner(){return !!localStorage.getItem('gh_token')}
+document.addEventListener('click',function(e){
+  if(isOwner()) return;
+  let card=e.target.closest('.card, .cta a');
+  if(!card) return;
+  if(adShown) return;
+  adShown=true;
+  window.open(MONETAG_LINK,'_blank');
+  setTimeout(()=>{adShown=false},30000);
+});
 let curFolder='books/';
 function encPath(p){return p.split('/').map(s=>encodeURIComponent(s)).join('/')}
 document.getElementById('token').value=localStorage.getItem('gh_token')||'';
