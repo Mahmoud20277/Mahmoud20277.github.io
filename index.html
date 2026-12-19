@@ -125,7 +125,7 @@ document.getElementById('secretLogo').addEventListener('click',()=>{
 });
 function setF(f,el){curFolder=f;document.querySelectorAll('.gridF button').forEach(b=>b.classList.remove('on'));el.classList.add('on')}
 function filterCat(c,el){document.querySelectorAll('.cat').forEach(x=>x.classList.remove('on'));el.classList.add('on');document.querySelectorAll('[data-cat]').forEach(d=>d.style.display=(c=='all'||d.dataset.cat==c)?'block':'none')}
-async function getF(folder){try{let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${folder?encPath(folder.replace(/\/$/,'')):''}`);let d=await r.json();return Array.isArray(d)?d:[]}catch(e){return[]}}
+async function getF(folder){try{let t=localStorage.getItem('gh_token')||document.getElementById('token').value.trim();let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${folder?encPath(folder.replace(/\/$/,'')):''}`,{headers:t?{Authorization:'Bearer '+t}:{}});let d=await r.json();return Array.isArray(d)?d:[]}catch(e){return[]}}
 function card(f,type,i){
  let name=f.name.replace(/-/g,' ').replace(/_/g,' ');
  let link=`https://mahmoud20277.github.io/${encPath(f.path)}`;
