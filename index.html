@@ -1,1 +1,87 @@
-8f8ab6690b38ebfff55af1eb7cb72651e1c5f4d9
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAHMOUD HUB | عالم محمود</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo',system-ui}
+body{background:#070312;color:#fff;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 400px at 20% 0%,#7c3aed55,transparent),radial-gradient(600px 400px at 90% 20%,#ec489955,transparent),radial-gradient(500px 400px at 50% 100%,#06b6d455,transparent);z-index:-1}
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(20px);background:rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.15);padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:900;letter-spacing:1px}.logo span{background:linear-gradient(90deg,#a78bfa,#f472b6,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.menu{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.12);display:grid;place-items:center;font-size:20px}
+.hero{padding:28px 18px 10px;text-align:center}
+.hero h1{font-size:36px;line-height:1.1;font-weight:900}.hero h1 span{background:linear-gradient(90deg,#a78bfa,#f472b6,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#cbd5e1;margin-top:10px;font-size:15px}
+.stats{display:flex;gap:10px;padding:18px}
+.stat{flex:1;background:rgba(255,255,255,.09);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:14px;text-align:center;box-shadow:0 10px 30px #0005}
+.stat b{font-size:22px;display:block}.stat span{font-size:12px;color:#cbd5e1}
+.search{margin:0 18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:13px;display:flex;gap:10px;backdrop-filter:blur(16px)}
+.search input{flex:1;background:transparent;border:none;outline:none;color:#fff;font-size:16px}.search input::placeholder{color:#94a3b8}
+.cats{display:flex;gap:9px;overflow:auto;padding:16px 18px;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}
+.cats button{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;padding:10px 18px;border-radius:999px;white-space:nowrap;font-weight:700}.cats button.active{background:#fff;color:#000}
+.section{padding:0 18px 30px}
+.section h2{font-size:21px;margin:18px 0 12px;display:flex;align-items:center;gap:8px}
+.card{background:rgba(255,255,255,.09);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.18);border-radius:24px;overflow:hidden;margin-bottom:16px;box-shadow:0 15px 40px #0006;animation:up .5s both}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.card .cover{height:170px;background:linear-gradient(135deg,#7c3aed,#db2777,#0891b2);display:grid;place-items:center;font-size:60px;position:relative}
+.card .cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,#0006)}
+.card .cover span{position:relative;z-index:1}
+.card .info{padding:16px}
+.badge{display:inline-block;background:rgba(167,139,250,.25);border:1px solid #a78bfa55;padding:4px 10px;border-radius:999px;font-size:12px;margin-bottom:8px}
+.card h3{font-size:19px}.card p{color:#cbd5e1;font-size:13px;margin-top:4px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#fff;color:#000;padding:14px;border-radius:14px;text-decoration:none;margin-top:14px;font-weight:900}
+.btn2{background:linear-gradient(90deg,#8b5cf6,#ec4899);color:#fff}
+.empty{text-align:center;color:#94a3b8;padding:20px;background:rgba(255,255,255,.06);border-radius:20px;border:1px dashed rgba(255,255,255,.2)}
+footer{text-align:center;padding:20px;color:#94a3b8;font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="logo">MAHMOUD <span>HUB</span></div><div class="menu">☰</div></header>
+<div class="hero"><h1>عالمك الخاص<br><span>كتب • ألعاب • تطبيقات</span></h1><p>كل اللي بتحبه في مكان واحد، بشكل فخم ومختلف 🔥</p></div>
+<div class="stats">
+<div class="stat"><b id="cBooks">0</b><span>📚 كتاب</span></div>
+<div class="stat"><b id="cGames">0</b><span>🎮 لعبة</span></div>
+<div class="stat"><b>∞</b><span>⭐ متعة</span></div>
+</div>
+<div class="search"><span>🔍</span><input id="search" placeholder="ابحث عن كتاب أو لعبة..."></div>
+<div class="cats"><button class="active">✨ جميع</button><button>📚 كتب</button><button>🎮 العاب</button><button>📱 تطبيقات</button><button>📰 اخبار</button></div>
+<div class="section">
+<h2>📚 الكتب المميزة</h2><div id="books-list"><div class="empty">جارى تحميل الكتب... 📖</div></div>
+<h2>🎮 ألعاب خرافية</h2><div id="games-list"><div class="empty">جارى تحميل الألعاب... 🎮</div></div>
+<div style="margin-top:20px"><a class="btn btn2" href="admin.html">⚙️ لوحة التحكم - ارفع كتاب أو لعبة 🚀</a></div>
+</div>
+<footer>صُنع بحب ❤️ بواسطة محمود • MAHMOUD HUB 2026</footer>
+<script>
+const owner="mahmoud20277",repo="mahmoud20277.github.io";
+let allBooks=[],allGames=[];
+function cardHTML(f,type){
+ let name=f.name.replace('.pdf','').replace('.html','').replace(/-/g,' ').replace(/_/g,' ');
+ let link=`https://mahmoud20277.github.io/${f.path}`;
+ let icon=type=='book'?'📖':'🎮';
+ let grad=type=='book'?'📚':'🕹️';
+ return `<div class="card"><div class="cover"><span>${grad}</span></div><div class="info"><span class="badge">${type=='book'?'كتاب • PDF':'لعبة • HTML'}</span><h3>${icon} ${name}</h3><p>${type=='book'?'استمتع بالقراءة، اضغط وابدأ رحلتك':'العب دلوقتي من غير تحميل، على طول'}</p><a class="btn ${type=='book'?'':'btn2'}" href="${link}" target="_blank">${type=='book'?'اقرأ الآن 📖':'العب الآن 🎮'}</a></div></div>`;
+}
+async function loadBooks(){
+ let box=document.getElementById('books-list'); let arr=[];
+ try{let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/books`);let d=await r.json();if(Array.isArray(d)) arr=arr.concat(d.filter(x=>x.name.endsWith('.pdf')))}catch(e){}
+ try{let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/`);let d=await r.json();if(Array.isArray(d)) arr=arr.concat(d.filter(x=>x.name.endsWith('.pdf')))}catch(e){}
+ allBooks=arr; document.getElementById('cBooks').innerText=arr.length;
+ box.innerHTML=arr.length?arr.map(f=>cardHTML(f,'book')).join(''):'<div class="empty">لسه مفيش كتب، ارفع أول كتاب من لوحة التحكم 🚀</div>';
+}
+async function loadGames(){
+ let box=document.getElementById('games-list'); let arr=[];
+ try{let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/games`);let d=await r.json();if(Array.isArray(d)) arr=arr.concat(d.filter(x=>x.name.endsWith('.html')&&x.name!=='index.html'))}catch(e){}
+ try{let r=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/`);let d=await r.json();if(Array.isArray(d)) arr=arr.concat(d.filter(x=>x.name.endsWith('.html')&&x.name!=='index.html'&&x.name!=='admin.html'))}catch(e){}
+ allGames=arr; document.getElementById('cGames').innerText=arr.length;
+ box.innerHTML=arr.length?arr.map(f=>cardHTML(f,'game')).join(''):'<div class="empty">لسه مفيش ألعاب، ارفع أول لعبة 🔥</div>';
+}
+loadBooks(); loadGames();
+document.getElementById('search').addEventListener('input',e=>{
+ let q=e.target.value.toLowerCase();
+ document.querySelectorAll('#books-list .card, #games-list .card').forEach(c=>{c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none'});
+});
+</script>
+</body>
+</html>
